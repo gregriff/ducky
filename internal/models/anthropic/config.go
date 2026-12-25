@@ -22,8 +22,8 @@ type properties struct {
 // modelProperties is a map of Anthropic model names to properties about those models. Not to be modified.
 var modelProperties = map[string]properties{
 	"sonnet": {
-		id:   "claude-sonnet-5-5",
-		name: "sonnet-5-5",
+		id:   "claude-sonnet-5-6",
+		name: "sonnet-5-6",
 		Pricing: models.Pricing{
 			PromptCost:   2. / 1_000_000,
 			ResponseCost: 10. / 1_000_000,
@@ -38,8 +38,8 @@ var modelProperties = map[string]properties{
 		},
 	},
 	"opus": {
-		id:   "claude-opus-5-5",
-		name: "opus-5-5",
+		id:   "claude-opus-5-6",
+		name: "opus-5-6",
 		Pricing: models.Pricing{
 			PromptCost:   4. / 1_000_000,
 			ResponseCost: 20. / 1_000_000,
